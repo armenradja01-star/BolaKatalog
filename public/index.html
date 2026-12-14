@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bola Katalog</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="wrap">
+    <header class="top">
+      <h1>Bola Katalog</h1>
+      <p>Jelajahi klub sepak bola dari liga top Eropa: stadion, sejarah, dan hasil pertandingan terakhir.</p>
+      <form id="search-form" class="search" role="search">
+        <input id="q" type="search" placeholder="Cari klub, mis. Arsenal" aria-label="Cari klub" autocomplete="off">
+        <button class="btn" type="submit">Cari</button>
+      </form>
+      <div class="toolbar">
+        <label for="league" class="muted">Liga:</label>
+        <select id="league"></select>
+      </div>
+    </header>
+    <main>
+      <p id="status" aria-live="polite"></p>
+      <ul id="grid" class="grid"></ul>
+    </main>
+  </div>
+  <script type="module" src="js/list.js"></script>
+</body>
+</html>

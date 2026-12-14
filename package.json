@@ -1,0 +1,9 @@
+{
+  "name": "bola-katalog",
+  "version": "1.0.0",
+  "description": "Frontend katalog klub sepak bola (Node.js + HTML/CSS/JS) memakai TheSportsDB API",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "dependencies": { "express": "^4.19.2" },
+  "license": "MIT"
+}
